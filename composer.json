@@ -1,0 +1,19 @@
+{
+    "name": "mahmoud/test_hexagonal",
+    "description": "test how to using hexagonal arch with php",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Mahmoud\\TestHexagonal\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "MahmoudReda",
+            "email": "mahreda19@gmail.com"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {}
+}
