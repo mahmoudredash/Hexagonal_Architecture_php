@@ -1,0 +1,11 @@
+<?php 
+
+namespace Mahmoud\TestHexagonal\Domain\Entity;
+
+
+class Customer{
+
+    public function __construct(public string $name, public string $email)
+    {
+    }
+}
